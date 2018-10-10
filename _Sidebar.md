@@ -3,5 +3,11 @@
   * [[Features|Features]]
   * [[News|News]]
   * [[Download|Download]]
-* Release Notes
-  * [[Echo-2018.10.09|Echo-2018.10.09-Release-Notes]]
+* Tutorials
+* Editor
+  * Release Notes
+    * [[Echo-2018.10.09|Echo-2018.10.09-Release-Notes]]
+* Settings
+* Resources
+* Nodes
+* Release your app
