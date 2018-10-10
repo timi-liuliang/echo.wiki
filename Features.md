@@ -1,5 +1,3 @@
-## Features
-
 ### Easy Concept  
 Scene manager is easy, No Entiy, No GameObject, No Component, No Prefab. Only Node and NodeTree. 
 
