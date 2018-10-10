@@ -3,7 +3,8 @@
   * [[Features|Features]]
   * [[News|News]]
   * [[Apps|Apps]]
-  * [[Download|Download]]
+  * [[Download Install Launch|Download-Install-Launch]]
+  * [[Compile from source code|Compile-echo-from-source-code]]
 * Editor
   * Release Notes
     * [[Echo-2018.10.09|Echo-2018.10.09-Release-Notes]]
