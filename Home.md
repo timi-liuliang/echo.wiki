@@ -10,7 +10,7 @@ A complete introduction to the echo editor.
 Settings for editor or app. 
 ## Resources  
 [[/image/home/resources.png]]   
-Introduce all resources echo support. how to create modify save them.
+Introduce all resources echo support. how to create modify and save them.
 ## Nodes  
 [[/image/home/nodes.png]]   
 The concept of node and node tree.
