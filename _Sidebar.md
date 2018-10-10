@@ -2,6 +2,7 @@
 * Get Started with Echo
   * [[Features|Features]]
   * [[News|News]]
+  * [[Apps|Apps]]
   * [[Download|Download]]
 * Tutorials
 * Editor
