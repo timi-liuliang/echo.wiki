@@ -3,6 +3,7 @@ Quick understand echo. and work you should do before development.
 ## Tutorials  
 Tutorials or samples make you learn app development with echo quickly
 ## Editor  
+[[/image/home/editor.png]]   
 A complete introduction to the echo editor.  
 ## Settings  
 Settings for editor or app. 
