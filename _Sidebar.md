@@ -8,8 +8,8 @@
 * Editor
   * Release Notes
     * [[Echo-2018.10.09|Echo-2018.10.09-Release-Notes]]
-* Setting
-* Resource
+* [[Setting|Setting-Introduction]]
+* [[Resource|Resource-Introduction]]
 * [[Node|Node-Introduction]] 
   * [[Node|Node]]
 * Tutorial
