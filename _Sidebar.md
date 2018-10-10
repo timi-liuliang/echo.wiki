@@ -5,7 +5,7 @@
   * [[Apps|Apps]]
   * [[Download Install Launch|Download-Install-Launch]]
   * [[Compile from source code|Compile-echo-from-source-code]]
-* Editor
+* [[Editor|Editor-Introduction]]
   * Release Notes
     * [[Echo-2018.10.09|Echo-2018.10.09-Release-Notes]]
 * [[Setting|Setting-Introduction]]
