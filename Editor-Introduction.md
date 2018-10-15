@@ -1,4 +1,4 @@
-## Edit Panels  
+## Panels  
 |Panels|  
 |---|  
 |1.MenuBar|  
