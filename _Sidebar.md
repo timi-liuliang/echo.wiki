@@ -10,6 +10,7 @@
     * [[Echo-2018.10.09|Echo-2018.10.09-Release-Notes]]
 * [[Setting|Setting-Introduction]]
 * [[Resource|Resource-Introduction]]
+  * [[TextureCube|TextureCube]]
 * [[Node|Node-Introduction]] 
   * [[Node|Node]]
 * Tutorial
