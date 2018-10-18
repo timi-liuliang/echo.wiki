@@ -10,3 +10,6 @@
 |6|Back|Negative Z|   
 
 [[/image/resource/texturecube_layout.png]]
+
+## Tools  
+1. [HDRI-to-CubeMap](https://matheowis.github.io/HDRI-to-CubeMap/) 
