@@ -4,7 +4,7 @@
   * [[News|News]]
   * [[Apps|Apps]]
   * [[Download Install Launch|Download-Install-Launch]]
-  * [[Compile from source code|Compile-echo-from-source-code]]
+  * [[Compile From Source Code|Compile-echo-from-source-code]]
 * [[Editor|Editor-Introduction]]
   * Release Notes
     * [[Echo-2018.10.09|Echo-2018.10.09-Release-Notes]]
