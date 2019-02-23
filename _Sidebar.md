@@ -8,13 +8,13 @@
 * [[Editor|Editor-Introduction]]
   * Release Notes
     * [[Echo-2018.10.09|Echo-2018.10.09-Release-Notes]]
-* [[Modules|Modules-Introduction]]
-  * Audio
-    * [[DecoderWav|DecoderWav]]
 * [[Setting|Setting-Introduction]]
 * [[Resource|Resource-Introduction]]
   * [[TextureCube|TextureCube]]
 * [[Node|Node-Introduction]] 
   * [[Node|Node]]
+* [[Modules|Modules-Introduction]]
+  * Audio
+    * [[DecoderWav|DecoderWav]]
 * Tutorial
 * Release your app
