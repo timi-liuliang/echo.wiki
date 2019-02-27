@@ -9,6 +9,7 @@
   * Release Notes
     * [[Echo-2018.10.09|Echo-2018.10.09-Release-Notes]]
 * [[Setting|Setting-Introduction]]
+  * [[PluginSettings|PluginSettings]]
 * [[Resource|Resource-Introduction]]
   * [[TextureCube|TextureCube]]
 * [[Node|Node-Introduction]] 
