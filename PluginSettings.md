@@ -1,0 +1,3 @@
+#### SearchPath
+##### ${EchoDir}/
+##### ${ProjectDir}/
