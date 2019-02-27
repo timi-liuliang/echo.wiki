@@ -18,4 +18,5 @@
   * Audio
     * [[DecoderWav|DecoderWav]]
 * Tutorial
+    * [[How to make a plugin|HowToMakeAPlugin]]
 * Release your app
