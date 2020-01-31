@@ -12,7 +12,7 @@
   * [[PluginSettings|PluginSettings]]
 * [[Resource|Resource-Introduction]]
   * [[TextureCube|TextureCube]]
-* [[Node|Node-Introduction]] 
+* [[Node|Node-Introduction]]
   * [[Node|Node]]
 * [[Modules|Modules-Introduction]]
   * Audio
@@ -20,3 +20,5 @@
 * Tutorial
     * [[How to make a plugin|How-To-Make-A-Plugin]]
 * Release your app
+* [[FAQ|FAQ-Home]]
+  * [[Compile|FAQ-Compile]]
