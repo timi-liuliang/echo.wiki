@@ -22,3 +22,4 @@
 * Release your app
 * [[FAQ|FAQ-Home]]
   * [[Compile|FAQ-Compile]]
+  * [[Script|FAQ-Script]]
