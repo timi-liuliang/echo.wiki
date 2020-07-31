@@ -20,6 +20,7 @@
 * Tutorial
     * [[How to make a plugin|How-To-Make-A-Plugin]]
 * Release your app
+  * [[Android|BuildForAndroid.md]]
 * [[FAQ|FAQ-Home]]
   * [[Compile|FAQ-Compile]]
   * [[Script|FAQ-Script]]
